@@ -2,7 +2,7 @@
 
 Web developer from Pilar, Buenos Aires. I build B2B portals and websites for small businesses, and I study Computer Engineering at Universidad del Salvador.
 
-📫 [benjaminmatterap@gmail.com](mailto:benjaminmatterap@gmail.com) · [LinkedIn](https://www.linkedin.com/in/benjamin-mattera-605580389)
+📫 [benjaminmatterap@gmail.com](mailto:benjaminmatterap@gmail.com) · [LinkedIn](https://www.linkedin.com/in/benjamin-mattera-paramio-390a22381)
 
 ---
 
