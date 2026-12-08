@@ -19,7 +19,7 @@ I offer websites to local businesses with no web presence. Before selling, I bui
 
 ## 🚀 Projects
 
-**WhatsApp Invoice Bot** · _Node.js, Google Cloud Vision, Google Sheets & Drive, Twilio_
+**WhatsApp Invoice Bot** (in progress) · _Node.js, Google Cloud Vision, Google Sheets & Drive, Twilio_
 A WhatsApp bot that receives invoice photos or PDFs, extracts the data with OCR and logs it in Google Sheets, storing the file in Drive. Built to handle different invoice layouts.
 
 **[Realtime Dash](https://github.com/BMattera2005/realtime-dash)** · _TypeScript, React, TanStack Query, Recharts_
