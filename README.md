@@ -1,54 +1,37 @@
 # Hi, I'm Benjamin Mattera Paramio 👋
 
-**Location:** Pilar, Buenos Aires  
-**Languages:** Spanish (Native), English (C1)
-**Email:** benjaminmatterap@gmail.com
+Web developer from Pilar, Buenos Aires. I build B2B portals and websites for small businesses, and I study Computer Engineering at Universidad del Salvador.
+
+📫 [benjaminmatterap@gmail.com](mailto:benjaminmatterap@gmail.com) · [LinkedIn](https://www.linkedin.com/in/benjamin-mattera-605580389)
 
 ---
 
-## 👨‍💻 About Me
+## 💼 What I'm working on
 
-I'm a Computer Engineering student at Universidad del Salvador with a passion for building modern web applications and automating processes. I specialize in React, TypeScript, and backend automation, and I enjoy tackling challenges in both frontend and backend development.
+**Habitat MA · Web Developer** (Oct. 2026 – present)
+I build and maintain [habitatma.com](https://www.habitatma.com), the production B2B portal of a ceramic and porcelain tile distributor: product catalog, PDF price lists generated automatically from Supabase, room galleries and lead capture via WhatsApp and email.
+_TanStack Start (React 19, SSR) · TypeScript · Tailwind CSS · Supabase · Vercel_
 
----
-
-## 🚀 Featured Projects
-
-### Daily Personal Finances
-*Jul. 2024 – Aug. 2024*  
-_TypeScript, React, Vite, Tailwind CSS, shadcn-ui_  
-- Developed a personal finance app to manage income and expenses.
-- Designed a modern, responsive UI using Tailwind CSS and shadcn-ui.
-- Built reusable React components and optimized workflow with Vite.
-
-### Realtime Dash
-*Jan. 2025 – Mar. 2025*  
-_TypeScript, React, Vite, Tailwind CSS, Recharts_  
-- Built a real-time dashboard visualizing cryptocurrency prices, weather, and exchange rates.
-- Integrated multiple APIs with TanStack Query.
-- Created interactive charts and responsive design.
-
-### WhatsApp Invoice Bot
-*Sep. 2025 – Oct. 2025*  
-_Node.js, Google APIs, Twilio, pdf2image_  
-- Developed a bot to extract data from invoice images/PDFs via WhatsApp.
-- Used Google Cloud Vision API for OCR and automated Google Sheets/Drive entry.
-- Designed to handle multiple invoice formats for scalability.
+**Freelance · Websites for small businesses** (Nov. 2026 – present)
+I offer websites to local businesses with no web presence. Before selling, I build a personalized demo with each business's real data. Prospecting, demo generation and deployment to Cloudflare Workers are automated.
 
 ---
 
-## 💻 Skills
+## 🚀 Projects
 
-- **Programming:** Python, C, Java, Scala
-- **Frameworks:** React, Node.js, Chart.js, Pandas
-- **Tools:** Git, Docker, PostgreSQL, Swagger
-- **Languages:** Spanish (Native), English (C1), German (C1)
+**WhatsApp Invoice Bot** · _Node.js, Google Cloud Vision, Google Sheets & Drive, Twilio_
+A WhatsApp bot that receives invoice photos or PDFs, extracts the data with OCR and logs it in Google Sheets, storing the file in Drive. Built to handle different invoice layouts.
 
----
-
-## 📫 Connect
-
-- Email: benjaminmatterap@gmail.com
-- GitHub: [BMattera2005](https://github.com/BMattera2005)
+**[Realtime Dash](https://github.com/BMattera2005/realtime-dash)** · _TypeScript, React, TanStack Query, Recharts_
+A real-time dashboard combining crypto prices, weather and exchange rates from several APIs, with interactive charts and light and dark mode.
 
 ---
+
+## 🛠️ Stack
+
+- **Languages:** TypeScript, JavaScript, Python, SQL, C, Java, Scala
+- **Frontend:** React, TanStack Start & Query, Tailwind CSS, shadcn/ui, Vite
+- **Backend & data:** Node.js, Supabase, PostgreSQL, REST APIs, Google Cloud
+- **Tools:** Git, Docker, Vercel, Cloudflare Workers, Claude Code
+
+🌎 Spanish (native) · English (C1)
